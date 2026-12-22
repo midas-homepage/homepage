@@ -288,5 +288,23 @@
       }
     ],
     "version": 1786434909684
+  },
+  {
+    "id": "Hyunseung-Lee",
+    "group": "undergraduate",
+    "nameKo": "이현승",
+    "nameEn": "Hyunseung Lee",
+    "role": "Undergraduate Intern",
+    "research": "TBD",
+    "email": "",
+    "current": "",
+    "img": "hyunseung-lee.jpg",
+    "education": [
+      {
+        "degree": "B.S.",
+        "detail": "Sangmyeong Univ."
+      }
+    ],
+    "version": 1797919787782
   }
 ]
