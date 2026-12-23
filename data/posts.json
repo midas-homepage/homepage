@@ -659,5 +659,19 @@
     "date": "2026-12-16",
     "img": [],
     "content": "<h4><span style=\"background-color: rgb(28, 37, 65); color: var(--text-muted);\">Hyunseung joined the group as an undergraduate 🎓 researcher🔬. Welcome! 🎉</span></h4><p><br></p>"
+  },
+  {
+    "id": 76,
+    "category": "photo",
+    "title": "Group Dinner 연구실 연말 회식",
+    "date": "2026-12-22",
+    "img": [
+      "data/images/img_76_0_my00w8qm_poaivh.jpg",
+      "data/images/img_76_1_my00w8qn_uq9fk6.jpg",
+      "data/images/img_76_2_my00w8qn_bzs2g6.jpg",
+      "data/images/img_76_3_my00w8qn_r5feg2.jpg",
+      "data/images/img_76_4_my00w8qo_ww79yi.jpg"
+    ],
+    "content": "<h4><span style=\"background-color: rgb(255, 255, 255); color: var(--text-muted);\">Group Dinner 연구실 연말 회식</span></h4><p><img src=\"[img0]\"></p><p><img src=\"[img1]\"></p><p><img src=\"[img2]\"></p><p><img src=\"[img3]\"></p><p><img src=\"[img4]\"></p><p><br></p>"
   }
 ]
